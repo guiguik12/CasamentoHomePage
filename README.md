@@ -39,4 +39,3 @@ Responsivo: Mobile-first design
 **Luiz Guilherme** - Desenvolvedor Full Stack  
 ✉️ luizgribeirocos@hotmail.com
 📱 WhatsApp: (69) 99213-0213
-💼 [Portfolio](https://luizguilherme.dev)
