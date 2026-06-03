@@ -24,16 +24,6 @@ Formulários: React Hook Form + EmailJS
 Responsivo: Mobile-first design
 ```
 
-
-## 💰 Preços Freelancer
-
-| Pacote | Preço | Entrega |
-|--------|-------|---------|
-| Starter | R$399 | 3 dias |
-| Standard | R$799 | 7 dias |
-| Premium | R$1499 | 14 dias |
-
-
 ## 📞 Suporte
 
 **Luiz Guilherme** - Desenvolvedor Full Stack  
